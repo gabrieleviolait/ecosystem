@@ -72,5 +72,6 @@ g.blendFunc(g.SRC_ALPHA,g.ONE);ball([0,0,0],5.65,[1,.4,.1],10,0);g.depthMask(tru
 function wake(){if(active&&visible&&!document.hidden&&!frame){last=0;frame=requestAnimationFrame(loop)}}
 function loop(t){frame=0;if(!active||!visible||document.hidden)return;if(last&&t-last<30){frame=requestAnimationFrame(loop);return}let dt=last?Math.min((t-last)/1000,.065):0;last=t;try{render(dt)}catch(e){fail();return}frame=requestAnimationFrame(loop)}
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();fail()});document.addEventListener('visibilitychange',()=>document.hidden?stop():wake());if('IntersectionObserver'in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting;visible?wake():stop()}).observe(field);if('ResizeObserver'in window)new ResizeObserver(()=>{if(active)resize()}).observe(field);else window.addEventListener('resize',()=>{if(active)resize()});reduce.addEventListener('change',()=>{if(reduce.matches){paused=true;endTour();setMode(false)}motionUI()});
-g.depthFunc(g.LEQUAL);ready=true;info();motionUI();status.textContent=tr('WebGL · sistema solare','WebGL · solar system');if(!reduce.matches&&innerWidth>760)setMode(true);
+g.depthFunc(g.LEQUAL);ready=true;info();motionUI();status.textContent=tr('WebGL · sistema solare','WebGL · solar system');// The Atlas is the default on every device. Universe 3D is opt-in.
+setMode(false);
 })();

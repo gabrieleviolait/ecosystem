@@ -28,3 +28,25 @@
 #gvx .gvx-flightbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:9px 12px;border-top:1px solid var(--line);background:#080b10}
 #gvx .gvx-flightbar small{font-size:10px;color:#a9b5c6;margin-left:auto}
 @media(max-width:760px){#gvx .gvx-flight{flex:none;min-height:0;height:clamp(340px,100vw,520px)}#gvx .gvx-flight-label{font-size:9px;max-width:115px}#gvx .gvx-flight-label.is-moon{font-size:9px;max-width:105px}#gvx .gvx-flightbar small{width:100%;margin-left:0}#gvx .gvx-mode-status{font-size:9px}}
+
+/* Subtle invitation to explore 3D; never flash or change text opacity. */
+#gvx .gvx-modebar [data-view="3d"][aria-pressed="false"]:not(:disabled){
+  color:#e7f2ff;
+  border-color:#7498c0;
+  background:#142236;
+  animation:gvx-invite-3d 4.8s ease-in-out infinite;
+}
+#gvx .gvx-modebar [data-view="3d"][aria-pressed="false"]:not(:disabled):hover,
+#gvx .gvx-modebar [data-view="3d"][aria-pressed="false"]:not(:disabled):focus-visible{
+  animation:none;
+  background:#233950;
+  border-color:#b4d7ff;
+  box-shadow:0 0 12px #80b9ff40;
+}
+@keyframes gvx-invite-3d{
+  0%,100%{border-color:#7498c0;box-shadow:0 0 0 0 #80b9ff00}
+  50%{border-color:#b0d1f6;box-shadow:0 0 12px 1px #80b9ff36}
+}
+@media(prefers-reduced-motion:reduce){
+  #gvx .gvx-modebar [data-view="3d"][aria-pressed="false"]:not(:disabled){animation:none}
+}
