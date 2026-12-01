@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://gv-ecosystem.pages.dev/sitemap.xml
+Sitemap: https://ecosystemgv.pages.dev/sitemap.xml
