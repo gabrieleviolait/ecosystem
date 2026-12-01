@@ -17,3 +17,6 @@ Dopo aver verificato il deployment, configura un redirect HTTP 301 da `/ecosiste
 
 ## Living universe
 Sole con logo ufficiale, corona animata, campo stellare canvas e orbita ellittica. Pausa durante interazione, fuori schermo e con preferenza di movimento ridotto. Gaming: Game Hacking Target e raccolta Videogames.
+
+## Universe 3D (v2)
+WebGL nativo, shader GLSL procedurali, otto pianeti con periodi distinti, satelliti derivati dalle 59 voci HTML, camera orbitale, tour e modalità pausa. Atlante 2D sempre disponibile; modalità predefinita su mobile e con movimento ridotto. Nessuna dipendenza o texture esterna. Scene e scale artistiche, non fisiche. Il catalogo HTML resta navigabile senza JavaScript.

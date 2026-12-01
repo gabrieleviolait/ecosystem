@@ -1,0 +1,30 @@
+
+/* Universe 3D: native WebGL enhancement, independent of the static atlas. */
+#gvx .gvx-modebar{display:flex;align-items:center;gap:6px;padding:8px 12px;border-bottom:1px solid var(--line);background:#080b10}
+#gvx .gvx-modebar[hidden],#gvx .gvx-universe[hidden],#gvx .gvx-flight-detail[hidden],#gvx .gvx-flight-label[hidden]{display:none!important}
+#gvx .gvx-modebar button,#gvx .gvx-flightbar button,#gvx .gvx-flight-detail button{background:transparent;border:1px solid #38404c;border-radius:3px;padding:7px 10px;color:#c5cfdf;font-size:12px;line-height:1.25;cursor:pointer}
+#gvx .gvx-modebar button[aria-pressed=true],#gvx .gvx-flightbar button[aria-pressed=true]{color:white;border-color:#c5a475;background:#2c2319}
+#gvx .gvx-modebar button:disabled,#gvx .gvx-flightbar button:disabled{opacity:.45;cursor:not-allowed}
+#gvx .gvx-mode-status{margin-left:auto;font-size:10px;color:#a8b5c5;text-align:right}
+#gvx.gvx-universe-on .gvx-mapframe>.gvx-viewport,#gvx.gvx-universe-on .gvx-mapframe>.gvx-mapfoot,#gvx.gvx-universe-on .gvx-mapframe>.gvx-maphead{display:none}
+#gvx .gvx-universe{display:flex;flex-direction:column;flex:1;min-height:0;background:#020409}
+#gvx .gvx-flight{position:relative;flex:1;min-height:480px;overflow:hidden;background:#020409;isolation:isolate}
+#gvx .gvx-flight canvas{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#gvx .gvx-flight canvas:active{cursor:grabbing}
+#gvx .gvx-flight-labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#gvx .gvx-flight-label{position:absolute;pointer-events:auto;transform:translate(-50%,0);border:0;background:#03060bb0;color:#e9ecf4;padding:3px 6px;border-radius:2px;white-space:nowrap;font-size:11px;line-height:1.3;text-shadow:0 1px 3px #000;max-width:180px;overflow:hidden;text-overflow:ellipsis}
+#gvx .gvx-flight-label:hover,#gvx .gvx-flight-label:focus-visible{background:#263545;z-index:20}
+#gvx .gvx-flight-label.is-planet{border-bottom:1px solid #8199b9;font-weight:650}
+#gvx .gvx-flight-label.is-sun{display:flex;align-items:center;gap:5px;color:#ffdd9b}
+#gvx .gvx-flight-label.is-sun img{width:15px;height:15px;background:#fff;border-radius:2px}
+#gvx .gvx-flight-label.is-moon{font-size:10px;max-width:155px}
+#gvx .gvx-flight-info{position:absolute;left:13px;top:12px;pointer-events:none;color:#b5c0d0;font-size:10px;letter-spacing:1.1px;text-transform:uppercase;max-width:70%;text-shadow:0 1px 4px #000}
+#gvx .gvx-flight-info strong{display:block;color:#f3e5cd;font-size:13px;letter-spacing:.2px;text-transform:none;margin-top:3px}
+#gvx .gvx-flight-detail{position:absolute;left:12px;right:12px;bottom:12px;z-index:30;background:#0a1019ef;border:1px solid #404a59;padding:12px;max-width:440px;box-shadow:0 8px 24px #0008}
+#gvx .gvx-flight-detail h3{margin:0 30px 4px 0;font-size:16px}
+#gvx .gvx-flight-detail p{margin:0 0 8px;color:#b9c5d6;font-size:12px}
+#gvx .gvx-flight-detail .gvx-flight-close{position:absolute;right:8px;top:8px;padding:3px 8px}
+#gvx .gvx-flight-detail a{display:inline-block;padding:6px 12px;background:#253345;border:1px solid #53677c;margin:4px 6px 0 0;font-size:12px}
+#gvx .gvx-flightbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:9px 12px;border-top:1px solid var(--line);background:#080b10}
+#gvx .gvx-flightbar small{font-size:10px;color:#a9b5c6;margin-left:auto}
+@media(max-width:760px){#gvx .gvx-flight{flex:none;min-height:0;height:clamp(340px,100vw,520px)}#gvx .gvx-flight-label{font-size:9px;max-width:115px}#gvx .gvx-flight-label.is-moon{font-size:9px;max-width:105px}#gvx .gvx-flightbar small{width:100%;margin-left:0}#gvx .gvx-mode-status{font-size:9px}}
