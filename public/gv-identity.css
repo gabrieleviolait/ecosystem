@@ -158,7 +158,10 @@ html,body { background:#151515; }
   border:0;
   padding:16px;
 }
-#gvx[data-language] .gvx-sector h3 { font-size:17px; }
+#gvx[data-language] .gvx-sector h3 { font-size:17px; font-weight:400; }
+#gvx[data-language] .gvx-catalog h2,
+#gvx[data-language] .gvx-welcome h2,
+#gvx[data-language] .gvx-flight-detail h3 { font-weight:400; }
 #gvx[data-language] .gvx-sector-desc { margin:7px 0 13px; font-size:12px; }
 #gvx[data-language] .gvx-project { border-top-color:var(--line); padding:12px 0; gap:11px; }
 #gvx[data-language] .gvx-project-icon {
@@ -171,7 +174,7 @@ html,body { background:#151515; }
   flex-basis:29px;
 }
 #gvx[data-language] .gvx-project-icon svg { width:20px; height:20px; }
-#gvx[data-language] .gvx-project h4 { font-size:14px; line-height:1.4; }
+#gvx[data-language] .gvx-project h4 { font-size:14px; line-height:1.4; font-weight:400; }
 #gvx[data-language] .gvx-project p { font-size:12px; line-height:1.5; margin:4px 0 7px; }
 #gvx[data-language] .gvx-project-meta { font-size:11px; gap:9px; }
 #gvx[data-language] .gvx-kind {
