@@ -22,7 +22,7 @@ Sole con logo ufficiale, corona animata, campo stellare canvas e orbita ellittic
 WebGL nativo, shader GLSL procedurali, otto pianeti con periodi distinti, satelliti derivati dalle 62 voci HTML, camera orbitale, tour e modalità pausa. Atlante 2D predefinito su tutti i dispositivi; Universe 3D attivabile volontariamente tramite il pulsante dedicato. Nessuna dipendenza o texture esterna. Scene e scale artistiche, non fisiche. Il catalogo HTML resta navigabile senza JavaScript.
 
 ## Nuovi progetti
-- STARFRONT / ARENA: alpha, [gioca online](https://starfront-arena.pages.dev/), [repository](https://github.com/gabrieleviolait/starfront-arena).
+- STARFRONT / ARENA: alpha, [gioca online](https://starfront.eu/).
 - GV Staging: [repository](https://github.com/gabrieleviolait/gv-staging) predisposto; codice e download in attesa di pubblicazione.
 
-- Groundfront Arena: FPS 3D PvP (alpha), [gioca online](https://groundfront-arena.pages.dev/), [repository pubblico](https://github.com/gabrieleviolait/Groundfront-Arena).
+- Groundfront Arena: FPS 3D PvP (alpha), [gioca online](https://groundfront-arena.pages.dev/).
